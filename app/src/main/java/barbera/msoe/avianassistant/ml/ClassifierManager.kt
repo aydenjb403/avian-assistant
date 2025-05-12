@@ -5,7 +5,6 @@ import android.graphics.Bitmap
 import barbera.msoe.avianassistant.utils.assetFilePath
 import org.pytorch.IValue
 import org.pytorch.Module
-import org.pytorch.Tensor
 import org.pytorch.torchvision.TensorImageUtils
 
 

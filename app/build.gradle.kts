@@ -6,7 +6,7 @@ plugins {
 }
 configurations.all {
     resolutionStrategy {
-        force("com.google.guava:guava:31.1-android") // ✅ Newer Android-compatible Guava
+        force("com.google.guava:guava:31.1-android")
     }
 }
 android {
@@ -93,9 +93,10 @@ dependencies {
 
 
     implementation("androidx.room:room-runtime:2.7.1")
-    kapt("androidx.room:room-compiler:2.7.1") // ✅ Required for code generation
+    kapt("androidx.room:room-compiler:2.7.1") //
 
     // Optional - for Room with Kotlin coroutines
     implementation("androidx.room:room-ktx:2.7.1")
     implementation(libs.kotlinx.metadata.jvm)
+    implementation("androidx.compose.material:material-icons-extended")
 }

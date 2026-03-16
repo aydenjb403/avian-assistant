@@ -86,6 +86,9 @@ fun AvianAssistantApp() {
             composable("login") {
                 LoginScreen(navController)
             }
+            composable("profile") {
+                ProfileScreen(navController)
+            }
         }
     }
 }

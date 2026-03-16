@@ -40,7 +40,7 @@ class UserRepository(private val context: Context) {
         prefs.edit().putLong("currentUserId", id).apply()
     }
 
-    private fun hash(password: String): String {
+    fun hash(password: String): String {
         val bytes = MessageDigest.getInstance("SHA-256").digest(password.toByteArray())
         return bytes.joinToString("") { "%02x".format(it) }
     }

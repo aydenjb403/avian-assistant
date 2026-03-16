@@ -33,7 +33,7 @@ fun BottomNavigationBar(navController: NavController) {
         NavItem("Upload", "upload", R.drawable.baseline_file_upload_24),
         NavItem("Camera", "camera", R.drawable.baseline_camera_alt_24),
         NavItem("History", "history", R.drawable.baseline_history_24),
-        NavItem("Logout", "logout", R.drawable.baseline_logout_24)
+        NavItem("Profile", "profile", R.drawable.baseline_person_24)
     )
 
     NavigationBar {
